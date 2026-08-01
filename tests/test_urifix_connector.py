@@ -14,7 +14,8 @@ from urirun_connector_urifix import (
 
 ROUTE_DIAGNOSE = "urifix://host/chain/query/diagnose"
 ROUTE_REPAIR = "urifix://host/chain/command/repair"
-ALL_ROUTES = {ROUTE_DIAGNOSE, ROUTE_REPAIR}
+ROUTE_DOCTOR = "urifix://host/doctor/query/report"
+ALL_ROUTES = {ROUTE_DIAGNOSE, ROUTE_REPAIR, ROUTE_DOCTOR}
 MODULE = "urirun_connector_urifix.core"
 
 

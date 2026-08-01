@@ -40,8 +40,9 @@
     "urifix"
   ],
   "routes": [
+    "urifix://host/chain/command/repair",
     "urifix://host/chain/query/diagnose",
-    "urifix://host/chain/command/repair"
+    "urifix://host/doctor/query/report"
   ],
   "adapterKinds": [
     "local-function"
