@@ -1,0 +1,50 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:95a1c869500f02e07f7cfe481a11815a45f942d8a9f98a022668a16c03ae3971",
+      "effects": [
+        "write"
+      ],
+      "id": "urifix://host/chain/command/repair",
+      "scheme": "urifix",
+      "source_id": "URIFIX_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_urifix/connector.manifest.json",
+      "uri": "urifix://host/chain/command/repair"
+    },
+    {
+      "content_sha256": "sha256:95a1c869500f02e07f7cfe481a11815a45f942d8a9f98a022668a16c03ae3971",
+      "effects": [
+        "read"
+      ],
+      "id": "urifix://host/chain/query/diagnose",
+      "scheme": "urifix",
+      "source_id": "URIFIX_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_urifix/connector.manifest.json",
+      "uri": "urifix://host/chain/query/diagnose"
+    },
+    {
+      "content_sha256": "sha256:95a1c869500f02e07f7cfe481a11815a45f942d8a9f98a022668a16c03ae3971",
+      "effects": [
+        "read"
+      ],
+      "id": "urifix://host/doctor/query/report",
+      "scheme": "urifix",
+      "source_id": "URIFIX_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_urifix/connector.manifest.json",
+      "uri": "urifix://host/doctor/query/report"
+    }
+  ],
+  "entry_count": 3,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "URIFIX_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_urifix/connector.registry.policy",
+  "spec_sha256": "sha256:7275e2112f51bf53ebd3df29a5fdb355d00f81733ac69a3cd440c77f5404a91c",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
