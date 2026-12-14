@@ -1,0 +1,5 @@
+# wellmanifest.registry/toon@1 projection=URIFIX_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[3]{id,uri,source_kind,effects}:
+  urifix://host/chain/command/repair,urifix://host/chain/command/repair,connector,write
+  urifix://host/chain/query/diagnose,urifix://host/chain/query/diagnose,connector,read
+  urifix://host/doctor/query/report,urifix://host/doctor/query/report,connector,read
